@@ -23,6 +23,7 @@ canvas {
   padding: 24px;
   text-align: center;
   pointer-events: none;
+  overflow-y: auto;
 }
 
 .lovely-message,
@@ -95,5 +96,11 @@ canvas {
 
   .poetic-line {
     margin-bottom: 22px;
+  }
+}
+
+@media (max-height: 800px) {
+  .birthday-message {
+    justify-content: flex-start;
   }
 }
